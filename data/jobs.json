@@ -21791,7 +21791,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-10-05"
     },
     "mojedelo:05387c55-5049-4c8a-8c58-de1e12f38a79": {
@@ -22335,7 +22335,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-10-05"
     },
     "mojedelo:3d759550-aa96-4283-8389-49b58a0368d0": {
@@ -23372,7 +23372,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": null,
-      "active": true,
+      "active": false,
       "first_seen": "2026-10-08"
     },
     "mojedelo:0d4c7e58-1622-4b15-a5c8-1948fa680bcd": {
@@ -34558,7 +34558,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-04"
     },
     "mojedelo:6c5569e5-c4ad-4af8-87ce-f4be14890918": {
@@ -35340,7 +35340,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-05"
     },
     "mojedelo:9499b883-ee0f-45c4-9fd6-16b99aebea81": {
@@ -35510,7 +35510,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-05"
     },
     "mojedelo:42d8df75-d46d-4f3e-a941-376e7bdb045f": {
@@ -38978,7 +38978,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-13"
     },
     "mojedelo:cf392c2d-7f08-4710-8ada-f0148a707729": {
@@ -39182,7 +39182,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 1,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:26487a7a-e0f6-47f8-8133-af4eecaede48": {
@@ -42939,7 +42939,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-24"
     },
     "mojedelo:e23eb5ae-622f-4fc0-8c02-f1f6b6721a1f": {
@@ -42973,7 +42973,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-24"
     },
     "mojedelo:217b29e2-5df8-450a-b7d4-6d808152a975": {
@@ -43211,7 +43211,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-24"
     },
     "mojedelo:2b77d35f-596c-401d-8b4e-3a1eadc8bf2d": {
@@ -43381,7 +43381,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:5f12c7f4-de01-413f-a32f-bbc2c7628f1d": {
@@ -43585,7 +43585,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:53c1dabe-27e7-423d-a06c-e2b055c70e7f": {
@@ -46868,6 +46868,23 @@
       "stopnja": 3,
       "active": true,
       "first_seen": "2026-12-04"
+    },
+    "mojedelo:18b70209-4f15-4db7-9757-b235604cf618": {
+      "id": "mojedelo:18b70209-4f15-4db7-9757-b235604cf618",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/senior-developer-php/18b70209-4f15-4db7-9757-b235604cf618",
+      "title": "Senior developer PHP",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-03",
+      "rok_prijave": "2027-01-02",
+      "kategorija": "IT in razvoj",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 5,
+      "active": true,
+      "first_seen": "2026-12-05"
     }
   },
   "seen": [
@@ -47515,6 +47532,7 @@
     "mojedelo:0fa73074-fdc6-47e7-9503-b5042bef3aa0",
     "mojedelo:0fabdb72-a4ae-45d1-b8c0-1fd734c1acc9",
     "mojedelo:0fabeabd-a8e3-4998-8049-7ca67350841c",
+    "mojedelo:0faff0a8-9a13-452c-9353-276ebae1df0a",
     "mojedelo:0fbb201c-2d31-4001-96b7-7f36e1018a98",
     "mojedelo:0fc5fd28-8785-4f73-9466-41efb51c910a",
     "mojedelo:0fccd126-4c3a-4efd-86ac-ab8fe3e199fc",
@@ -47733,6 +47751,7 @@
     "mojedelo:189669b7-3779-4db5-a175-1d6a13bb4268",
     "mojedelo:18b5e347-8da3-459b-9aac-7c1e1a6269ba",
     "mojedelo:18b62529-e1c5-48cd-a0ea-cab237d08fa1",
+    "mojedelo:18b70209-4f15-4db7-9757-b235604cf618",
     "mojedelo:18d2a692-3d2e-4d38-8658-b6a59ff711eb",
     "mojedelo:18dfe90e-93b4-41e1-a5e1-fa2bb8a3ab31",
     "mojedelo:18e5e9d1-007d-4a60-b883-e5e3b1c7d92a",
