@@ -7086,7 +7086,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-05"
     },
     "mojedelo:b8633157-e6de-408e-8d15-0f0e51f217f9": {
@@ -7103,7 +7103,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-05"
     },
     "mojedelo:b5d74301-a794-428d-a28d-0fa23eef6b74": {
@@ -7137,7 +7137,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-05"
     },
     "mojedelo:32a86c60-e98e-4afb-8db4-482d842e3316": {
@@ -39301,7 +39301,7 @@
       "izmene": "1 izmena",
       "izpit": "kat. B",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:ab9e7f88-3a04-41f0-aab4-0b93d7b1df00": {
@@ -39318,7 +39318,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:63e1f02c-f1c5-4c2d-b98d-1624306ff189": {
@@ -39335,7 +39335,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:9a6304af-d644-436b-8438-ad1ada3fc38c": {
@@ -39352,7 +39352,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:35e735dd-326b-4688-93e7-3d9696340e5e": {
@@ -39369,7 +39369,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-16"
     },
     "mojedelo:7283b5a8-ee76-46f4-a5a6-59a4b26e9c3c": {
@@ -39641,7 +39641,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": null,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:95b462bc-c727-41a3-a664-5437b87a6cea": {
@@ -39828,7 +39828,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:96c85df9-2d39-42f7-b80f-fa14188eee16": {
@@ -39862,7 +39862,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:de71e0e1-2ee3-4505-baae-9079856b06d5": {
@@ -39913,7 +39913,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:e4a2d824-340c-4d52-919e-375be8d3045b": {
@@ -39964,7 +39964,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:d28f8a77-e068-46e7-9cd1-5ab322d52574": {
@@ -40032,7 +40032,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:f41b4b33-bd06-46e0-a3ea-21ead021d649": {
@@ -40049,7 +40049,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:274f8b4c-7848-4c4d-a8c3-14a473d56434": {
@@ -40236,7 +40236,7 @@
       "izmene": "",
       "izpit": "kat. C",
       "stopnja": 1,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-17"
     },
     "mojedelo:540c826b-3c4d-431e-bb95-b1b015a8a971": {
@@ -41868,7 +41868,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-20"
     },
     "mojedelo:23368266-30c2-4967-8b4f-9bdca2452c5a": {
@@ -41936,7 +41936,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-20"
     },
     "mojedelo:cc3bd3ab-10d7-445d-b330-dc61e8a94f62": {
@@ -45778,7 +45778,7 @@
       "izmene": "1 izmena",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-03"
     },
     "mojedelo:589a14f5-17a0-4408-b280-83f5cb28a4dd": {
@@ -46322,7 +46322,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-04"
     },
     "mojedelo:a5831d0e-0916-4b42-a6ce-74b83b2a62e4": {
@@ -46713,7 +46713,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-04"
     },
     "mojedelo:edde1cb2-e350-473b-a4ba-0f7e69b7f943": {
@@ -46730,7 +46730,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-04"
     },
     "mojedelo:e897db41-0717-40fe-b2bc-f0b98b4b33a1": {
@@ -47053,7 +47053,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-07"
     },
     "mojedelo:7034bd1f-dde3-4791-8737-fd4876d2f8e1": {
@@ -48005,7 +48005,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:af3b8493-1cb5-46d7-9af9-6baaf81718e1": {
@@ -48022,7 +48022,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:90cfcdde-cc14-421b-807b-a6eaf4838480": {
@@ -48039,7 +48039,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:b8f0b8f5-aded-45b3-991f-f437ad47d7f1": {
@@ -48056,7 +48056,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:f05a0b75-c32d-4087-8deb-8829a87de603": {
@@ -48090,7 +48090,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:8a4be350-47f0-436d-9740-646641749d22": {
@@ -48107,7 +48107,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:b3eb1df6-10e0-450f-9661-4d4ee9775525": {
@@ -48141,7 +48141,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:dbdff1bc-7dfc-4b41-b752-4256599787f8": {
@@ -48260,7 +48260,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:46ae6713-a488-4607-aef7-73dafd82fefb": {
@@ -48311,7 +48311,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:392c66c5-25f5-4e72-9054-3de5f54511d8": {
@@ -48566,7 +48566,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:07ec21e4-8418-4e51-a46d-baab6f4be581": {
@@ -49144,7 +49144,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-11"
     },
     "mojedelo:f73577de-f4ed-4da5-bb5e-51f8db942d58": {
@@ -49161,7 +49161,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-11"
     },
     "mojedelo:3aa5d100-9923-4b07-87bd-3ad565673be4": {
@@ -49178,7 +49178,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-11"
     },
     "mojedelo:dbb978e1-2a04-4025-9f5d-af434239756f": {
@@ -49756,7 +49756,7 @@
       "izmene": "1 izmena",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-15"
     },
     "mojedelo:6ad54799-3de6-4b91-a2ac-33b3f06150fe": {
@@ -50744,6 +50744,210 @@
       "stopnja": 3,
       "active": true,
       "first_seen": "2026-12-16"
+    },
+    "mojedelo:f03d79c5-283f-402a-8189-d5c4321503e5": {
+      "id": "mojedelo:f03d79c5-283f-402a-8189-d5c4321503e5",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/delavec-v-oddelku-izdelave-navitij/f03d79c5-283f-402a-8189-d5c4321503e5",
+      "title": "Delavec v Oddelku izdelave navitij",
+      "kraj": "Ljubljana",
+      "regija": "Gorenjska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Proizvodnja",
+      "placa": "",
+      "izmene": "3 izmene",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:f6d87ef1-a8fe-44fb-b28f-4414b2ec34ad": {
+      "id": "mojedelo:f6d87ef1-a8fe-44fb-b28f-4414b2ec34ad",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/prodajalec-ka-m-z/f6d87ef1-a8fe-44fb-b28f-4414b2ec34ad",
+      "title": "Prodajalec/ka (m/ž)",
+      "kraj": "Supernova Rudnik Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Trgovina",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:d6e23584-3857-4598-880e-8187bed0fce8": {
+      "id": "mojedelo:d6e23584-3857-4598-880e-8187bed0fce8",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/svetovalec-za-medicinske-pripomocke-in-rehabilitacijsko-opremo-m-z/d6e23584-3857-4598-880e-8187bed0fce8",
+      "title": "Svetovalec za medicinske pripomočke in rehabilitacijsko opremo (m/ž)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-05",
+      "kategorija": "Drugo",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 5,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:d5fdd1dd-91b0-4862-baf4-fb12877e5fb1": {
+      "id": "mojedelo:d5fdd1dd-91b0-4862-baf4-fb12877e5fb1",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/agent-v-klicnem-centru-za-nemski-trg/d5fdd1dd-91b0-4862-baf4-fb12877e5fb1",
+      "title": "Agent v klicnem centru za nemški trg",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Klicni center in podpora strankam",
+      "placa": "13 €/h",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 2,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:3360fa7b-e97c-45d9-b36f-d2d0ead492f1": {
+      "id": "mojedelo:3360fa7b-e97c-45d9-b36f-d2d0ead492f1",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/proizvodni-delavec-m-z-ljubljana/3360fa7b-e97c-45d9-b36f-d2d0ead492f1",
+      "title": "Proizvodni delavec (m/ž) - Ljubljana",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-03",
+      "kategorija": "Proizvodnja",
+      "placa": "",
+      "izmene": "3 izmene",
+      "izpit": "",
+      "stopnja": 2,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:f5c75dc2-90d8-4edf-9637-5331c5b78944": {
+      "id": "mojedelo:f5c75dc2-90d8-4edf-9637-5331c5b78944",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/servisni-svetovalec-za-kleparsko-licarska-popravila-z-m-d/f5c75dc2-90d8-4edf-9637-5331c5b78944",
+      "title": "Servisni svetovalec za kleparsko-ličarska popravila (ž/m/d)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-03",
+      "kategorija": "Proizvodnja",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 5,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:e779a006-6b7d-480e-8c0d-fd75d10a6aa3": {
+      "id": "mojedelo:e779a006-6b7d-480e-8c0d-fd75d10a6aa3",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/prodajalec-ka-m-z/e779a006-6b7d-480e-8c0d-fd75d10a6aa3",
+      "title": "Prodajalec/ka (m/ž)",
+      "kraj": "City Park Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Trgovina",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:edfb1210-932a-415c-bc8f-dd1091eaa4df": {
+      "id": "mojedelo:edfb1210-932a-415c-bc8f-dd1091eaa4df",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/bolnicar-negovalec-spremljevalec-v-bolnisnicni-dejavnosti-za-potrebe-stomatoloske-klinike-m-z/edfb1210-932a-415c-bc8f-dd1091eaa4df",
+      "title": "Bolničar negovalec, spremljevalec v bolnišnični dejavnosti za potrebe Stomatološke klinike (m/ž)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2026-12-31",
+      "kategorija": "Zdravstvo in nega",
+      "placa": "",
+      "izmene": "1 izmena",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:c4143d4b-e900-4f8b-8a56-a6b2cce28107": {
+      "id": "mojedelo:c4143d4b-e900-4f8b-8a56-a6b2cce28107",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/knjigovez-m-z/c4143d4b-e900-4f8b-8a56-a6b2cce28107",
+      "title": "Knjigovez (m/ž)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Drugo",
+      "placa": "",
+      "izmene": "1 izmena",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:8f2ccf96-6356-4826-b5a9-5f861557603d": {
+      "id": "mojedelo:8f2ccf96-6356-4826-b5a9-5f861557603d",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/delavec-v-proizvodnji-papirja-m-z/8f2ccf96-6356-4826-b5a9-5f861557603d",
+      "title": "Delavec v proizvodnji papirja (m/ž)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Proizvodnja",
+      "placa": "",
+      "izmene": "",
+      "izpit": "kat. B",
+      "stopnja": 2,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:2a3fed32-0fe8-4c25-8cc8-63d8410a562e": {
+      "id": "mojedelo:2a3fed32-0fe8-4c25-8cc8-63d8410a562e",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/referent-najema-skladiscnik-m-z/2a3fed32-0fe8-4c25-8cc8-63d8410a562e",
+      "title": "Referent najema - skladiščnik (m/ž)",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Skladišče",
+      "placa": "",
+      "izmene": "1 izmena",
+      "izpit": "kat. B",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
+    },
+    "mojedelo:df8ac2ee-4d50-4128-9b40-4f13e68bb134": {
+      "id": "mojedelo:df8ac2ee-4d50-4128-9b40-4f13e68bb134",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/serviser-elektro-strojev-in-orodja-m-z/df8ac2ee-4d50-4128-9b40-4f13e68bb134",
+      "title": "Serviser elektro strojev in orodja m/ž",
+      "kraj": "Ljubljana",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-16",
+      "rok_prijave": "2027-01-15",
+      "kategorija": "Vzdrževanje in servis",
+      "placa": "",
+      "izmene": "1 izmena",
+      "izpit": "kat. B",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-17"
     }
   },
   "seen": [
@@ -50844,6 +51048,7 @@
     "kariera:kari522d453c72bd480e8782889532c67785",
     "kariera:kari53dcb852c485450c8bf44f6900e89384",
     "kariera:kari544627f4583d42c6b618b0119d9c12d6",
+    "kariera:kari546ba8a47d934d14b4b179e066799be4",
     "kariera:kari55015c37de2a41efa801e8c711755dc4",
     "kariera:kari556efd9c21604294b8c17902ea4e4213",
     "kariera:kari559ebdd855d140649574c302e8780294",
@@ -51038,6 +51243,7 @@
     "kariera:karifa215e3d645e49e7b8787b639b3998ac",
     "kariera:karifa2cd704c9e94e94875ec304526730a8",
     "kariera:karifb69172babaa4ce596f0aced76770635",
+    "kariera:karifcd3c72535e84d66a023876c3eaa6f70",
     "kariera:karifd14647aa6114261a859ad898d88d453",
     "kariera:karifd5da7686a4d4aa28952009e03d1dfe0",
     "kariera:karife28038320da4ad6a52d8887026963af",
@@ -51761,6 +51967,7 @@
     "mojedelo:1bf94d87-a8b6-4eda-8e37-439d86f156fb",
     "mojedelo:1c03db45-15ff-4768-8717-3d6f1f0f5eed",
     "mojedelo:1c0b2205-8f3b-4ef9-9f57-ae91e14caac8",
+    "mojedelo:1c0edee1-c3f5-4365-b3c9-0c6c6ee4217f",
     "mojedelo:1c147118-841c-46eb-828e-ab6f4e2cd7b5",
     "mojedelo:1c1623bb-6bdb-4a06-8a9d-4a427cccf79b",
     "mojedelo:1c190e95-7bd3-4feb-8e65-273f7be53107",
@@ -52124,6 +52331,7 @@
     "mojedelo:2a0714d2-257f-4fa0-afe1-6404865b1d74",
     "mojedelo:2a36e8e0-4e51-44ad-bbc9-dd64afdf8986",
     "mojedelo:2a3ebbd2-67ca-404f-9ac1-cc4297c0e713",
+    "mojedelo:2a3fed32-0fe8-4c25-8cc8-63d8410a562e",
     "mojedelo:2a4ba51a-97c5-4b63-9351-52e48bdb6969",
     "mojedelo:2a56c842-6aef-4842-8b55-3d0d4c826e83",
     "mojedelo:2a577d93-eaa1-400c-8433-54ed57186684",
@@ -52296,6 +52504,7 @@
     "mojedelo:30c74167-fd27-464a-bd03-7e6e94d22614",
     "mojedelo:30d37f71-4d66-4584-884b-a1566bb17e99",
     "mojedelo:30e7b1e1-a4d8-488c-9419-5475faaff8d4",
+    "mojedelo:310fb007-0fe9-4f97-a1fd-006613c4f077",
     "mojedelo:3132a7f2-6850-4165-9f4d-6fd02bf1457b",
     "mojedelo:31399a78-f58e-4cad-ab94-9b8cf20f230d",
     "mojedelo:313bdb79-776a-488d-af66-ee10389433eb",
@@ -52351,6 +52560,7 @@
     "mojedelo:33337ff2-24c6-45fd-8707-45ac85d58d88",
     "mojedelo:3334bbb4-039c-4ea3-9096-f7c244c21873",
     "mojedelo:3347770e-5544-4ec7-a8fc-133dd475fee0",
+    "mojedelo:3360fa7b-e97c-45d9-b36f-d2d0ead492f1",
     "mojedelo:33659c38-63ef-4239-87fb-923febe7b045",
     "mojedelo:338c812d-53f1-4785-bb4f-3c4109985797",
     "mojedelo:338d4432-7fad-480e-a577-9d2378b25bdd",
@@ -52707,10 +52917,12 @@
     "mojedelo:42a18e2e-ce8d-474d-96db-7ed4bc2e4ee6",
     "mojedelo:42a71a3d-09ef-4883-ad00-b7227e0f8626",
     "mojedelo:42abc1d0-45dd-4874-8fe1-279e8abb2bf2",
+    "mojedelo:42d480ea-6303-4ffe-952e-e40da5b096c6",
     "mojedelo:42d8df75-d46d-4f3e-a941-376e7bdb045f",
     "mojedelo:42ec4a4a-dabc-495f-b186-ef3abe1694d3",
     "mojedelo:42ef0e1d-7a5b-4710-bef4-b7075c099106",
     "mojedelo:42f0243c-e130-46be-bd86-d4ff26ad5d05",
+    "mojedelo:430b018c-235d-41a6-a465-7102228fff8f",
     "mojedelo:43107c8a-df80-4cc7-bd03-ffa07eedfcd2",
     "mojedelo:43192ac6-5948-403d-8f25-eeb6829d91cb",
     "mojedelo:43204de7-6e61-4c40-aea5-54e1f4d7df08",
@@ -53709,6 +53921,7 @@
     "mojedelo:6bf28e4d-34f8-4c5e-96f0-3e5a84553e59",
     "mojedelo:6bfd66bc-e7b1-4c9f-a51f-a7ccb67dad13",
     "mojedelo:6c11c3f1-e2e9-4846-bc6c-25a27871ffd3",
+    "mojedelo:6c25169e-cf70-4e81-b72a-422297f589bb",
     "mojedelo:6c2fa66d-69f4-4ca6-89d5-c2f7de68f696",
     "mojedelo:6c398fcc-9d61-4de9-bb8c-a8e3da05e97c",
     "mojedelo:6c456c57-fb91-4305-921e-54622209b242",
@@ -53875,6 +54088,7 @@
     "mojedelo:718d2979-202c-443e-a2da-354b8d13925d",
     "mojedelo:7191872d-4d58-49e7-a3cf-868d0da45297",
     "mojedelo:71a2185f-906f-4f35-9339-4931ce66cdf8",
+    "mojedelo:71ae8f63-b4f0-48c3-bfc6-86659137460c",
     "mojedelo:71aef192-295e-437d-86a3-6d1baea2cd25",
     "mojedelo:71b34bdb-1aad-40bb-b7e0-b16a02f7acd8",
     "mojedelo:71c1dd27-dc6b-4e83-bc3e-088ac6c02cf0",
@@ -54246,6 +54460,7 @@
     "mojedelo:803f1520-ea90-45d4-a008-ae5b065031dc",
     "mojedelo:8041ed15-c05f-4e0b-b82a-143be71bf0a3",
     "mojedelo:80422c1c-e2c5-423c-874c-28f41c2dd2ba",
+    "mojedelo:8044ffae-2508-4f00-a3f7-17b10a9d0581",
     "mojedelo:8045ca8e-de17-4e2c-b374-625fd10ceef2",
     "mojedelo:8046e232-1da6-464e-a7f4-ecabb502e106",
     "mojedelo:804a0862-166d-4b35-a4d1-a6ed529c36fd",
@@ -54454,6 +54669,7 @@
     "mojedelo:88ed27b0-742c-476f-aae4-5b929144a420",
     "mojedelo:88f206bf-2b55-4a08-b976-27f71271ceb7",
     "mojedelo:8923a7a9-2de6-4bc1-9091-c621009aecb0",
+    "mojedelo:8934472f-2163-4cea-b2df-89a0a18db3a6",
     "mojedelo:89359c22-fd51-4f0a-a3fb-e0a19019c9f4",
     "mojedelo:894609be-e47e-44e4-86d2-dfc8d87eef0a",
     "mojedelo:89584b26-5942-4134-88f8-fe1be8e01910",
@@ -54584,6 +54800,7 @@
     "mojedelo:8e83a03e-5c84-4d63-8038-1049a9a1a4ec",
     "mojedelo:8e8b9d68-ef4a-4a2e-b0f3-25a1ab8cfbaa",
     "mojedelo:8e912e1e-7de0-475e-ac8f-8fe124fb3570",
+    "mojedelo:8e9f245f-e3bd-44db-9628-4f19f888b9fd",
     "mojedelo:8e9fe50f-fe89-4416-89b0-551001ca459b",
     "mojedelo:8ebdfeb9-b793-4b46-bf0f-c59f82d7b82b",
     "mojedelo:8ec278a7-eadf-441b-a88b-1696e6160a67",
@@ -54599,6 +54816,7 @@
     "mojedelo:8f0caad0-ae15-46d9-9201-e4e864863a43",
     "mojedelo:8f16735b-ef6f-481c-a012-498257d03324",
     "mojedelo:8f16d431-4ce9-48a6-8536-59133ba99538",
+    "mojedelo:8f2ccf96-6356-4826-b5a9-5f861557603d",
     "mojedelo:8f2dca97-38e8-4146-8670-0ea370c52397",
     "mojedelo:8f2ff120-2d02-4462-8a89-c1b9f2cdc0d1",
     "mojedelo:8f395f8a-a438-4110-b47a-0d17a20afabc",
@@ -54662,6 +54880,7 @@
     "mojedelo:921fd329-d00a-493f-b2ee-c4c218ca8bc1",
     "mojedelo:922111ea-9b5b-4246-bc00-92f7bb9101bf",
     "mojedelo:92305b30-b17e-43c6-a14e-015c3609dcb3",
+    "mojedelo:92324e71-707e-46da-8bb3-19eeea054120",
     "mojedelo:923bfd86-5c3c-4adb-86c9-a1a48ada32d9",
     "mojedelo:923c4b19-93c9-48ac-9702-10ffff14bd51",
     "mojedelo:923d64da-f054-4aa6-887d-660e75316a26",
@@ -54800,6 +55019,7 @@
     "mojedelo:971c20f6-4c4c-4537-8184-f14050495ecb",
     "mojedelo:9724e366-4dfc-4c06-a665-ccc8ae47f1cd",
     "mojedelo:972b745b-b881-449a-8399-8f3695e816a9",
+    "mojedelo:972df353-ea94-4bf3-8e14-d9af3219d165",
     "mojedelo:9732aa0e-56a4-456b-913e-03783796dfd4",
     "mojedelo:973309cb-b24a-4673-b329-9e17d77fb44f",
     "mojedelo:97516a7d-8995-4a2b-9914-327a46703229",
@@ -54979,6 +55199,7 @@
     "mojedelo:9ef8dad5-8681-4835-bce8-9be30534e0a0",
     "mojedelo:9f03b7c2-a4b4-4b31-a8ad-000609aca5aa",
     "mojedelo:9f29a0b9-d5c1-4f6a-b894-a96fd416914d",
+    "mojedelo:9f2dc032-0080-4572-aa81-715b2afd61e0",
     "mojedelo:9f38a803-fa9b-4f57-9c44-8bbf0a8f4c61",
     "mojedelo:9f3ba9cd-e206-4cf1-ba93-b3179f2d49d2",
     "mojedelo:9f42da99-a499-433f-a55a-f27076c25e07",
@@ -55047,6 +55268,7 @@
     "mojedelo:a23f9d95-8da5-4d96-9e1c-98c680a93aeb",
     "mojedelo:a2414897-0dcb-4112-8aad-0abe019f5a65",
     "mojedelo:a2427026-835b-491e-b998-4e5b4f5dd3a5",
+    "mojedelo:a24e084e-b8eb-400d-9a78-528997e6e5f2",
     "mojedelo:a260f85c-1a3b-4823-91f7-501dd16b675f",
     "mojedelo:a265b81b-50ec-4066-8003-07409e9014b8",
     "mojedelo:a29b9b55-47c0-406b-bdce-e844a9a6c9ac",
@@ -55497,6 +55719,7 @@
     "mojedelo:b405a787-3c7b-456d-8296-4c77d6bd9756",
     "mojedelo:b41300cb-4f47-4b89-8fcd-43143f96541d",
     "mojedelo:b41d9dc2-3a30-4a11-9a91-321f4026d403",
+    "mojedelo:b4267b35-1556-4c63-b914-7042cddde49b",
     "mojedelo:b4387f8e-528c-4f87-81b3-75262a56c8c0",
     "mojedelo:b4389950-288b-4d1d-93d2-fe6c1d7cf075",
     "mojedelo:b44995cc-faff-4b27-be01-80b0f330c2c4",
@@ -55859,6 +56082,7 @@
     "mojedelo:c31620ee-ca8e-44b0-9a67-fac7bff8f863",
     "mojedelo:c3182954-7d13-4c52-8c98-81e74a387554",
     "mojedelo:c3212110-86f6-4f4b-ab3c-1935ece0cd74",
+    "mojedelo:c3230eb2-3716-4301-b744-2de2843b566e",
     "mojedelo:c32323ba-bc4a-4c55-8a9a-74e1135c20a6",
     "mojedelo:c32b7f04-0c91-4aee-b478-2fe7670e838a",
     "mojedelo:c359361d-334f-49cc-998c-88a828e298fa",
@@ -55884,6 +56108,7 @@
     "mojedelo:c40b3f70-921e-4070-9056-94134f436514",
     "mojedelo:c40ba0a5-c132-4e37-a449-18b6134a8130",
     "mojedelo:c412600e-fd9d-477f-920e-52652a9e162c",
+    "mojedelo:c4143d4b-e900-4f8b-8a56-a6b2cce28107",
     "mojedelo:c4146db2-86ab-415f-b76e-489b7d9821bd",
     "mojedelo:c4151771-10c0-4505-b350-5b338a0013ba",
     "mojedelo:c41bf4fd-07e6-4edf-a5d7-b43544aac195",
@@ -56231,6 +56456,7 @@
     "mojedelo:d1ae4af8-2200-44ed-8c74-123256bbe23b",
     "mojedelo:d1c49c50-0262-4a2f-bc66-a388a9e96d1d",
     "mojedelo:d1ca14dc-63ce-43ce-83c4-4931bf5af179",
+    "mojedelo:d1dec8ef-1541-4840-b2d6-c35bdc2ae359",
     "mojedelo:d1df44ca-afb8-4707-b459-9f53f139cdb8",
     "mojedelo:d1e6ead1-60a4-4af8-bf01-d725178802a8",
     "mojedelo:d1f9609a-8631-4be3-964e-1854f4c96d60",
@@ -56330,6 +56556,7 @@
     "mojedelo:d5c0a559-69c5-4d25-ae86-b3ae13ff98df",
     "mojedelo:d5d084f8-322e-4cd6-af0b-449a2241de8e",
     "mojedelo:d5e7abb2-b869-498b-afa6-2ab81b59edb9",
+    "mojedelo:d5fdd1dd-91b0-4862-baf4-fb12877e5fb1",
     "mojedelo:d60a9bf0-7bdb-41a1-b834-632f9f7f9a2b",
     "mojedelo:d60efe6e-7dc8-446a-b786-49d765c2d976",
     "mojedelo:d617d8fd-fa13-4bae-b62e-80b0d87ff220",
@@ -56356,6 +56583,7 @@
     "mojedelo:d6cabb0e-c700-4c85-a7dc-acfb8c707141",
     "mojedelo:d6d60702-5b32-4838-bae1-f2302b30931e",
     "mojedelo:d6dc8b11-5fdc-4e38-8bb3-6835f006de0f",
+    "mojedelo:d6e23584-3857-4598-880e-8187bed0fce8",
     "mojedelo:d6e294e6-4044-4932-ba91-d7cca89b6467",
     "mojedelo:d6e52fe5-5a1f-4423-aa17-f03261d32180",
     "mojedelo:d6f4df0a-8caa-4c9d-92f1-14d6f7a0be9a",
@@ -56467,6 +56695,7 @@
     "mojedelo:db80c63a-e1dd-485f-9ef3-1f98d93117d5",
     "mojedelo:db87cf19-5c04-4efa-9b08-382b0b299e19",
     "mojedelo:db8ce08a-4dd7-40ea-99b7-36952852c52f",
+    "mojedelo:db8e6f3b-6ae8-4e00-9bae-cfc10f405df2",
     "mojedelo:db91515d-3c43-4d16-9ffb-0da5afed90cc",
     "mojedelo:db9a5073-c085-4aea-81d5-9137655d4788",
     "mojedelo:dbacfb53-9f5c-45c5-8a7f-8326d3fd1e6e",
@@ -56565,6 +56794,7 @@
     "mojedelo:df6931e9-19b0-4885-ada8-766d3593a05b",
     "mojedelo:df70f2ab-61d1-4c6b-b822-f0774b4c44fa",
     "mojedelo:df74af19-7f33-492b-bc22-141123632f0b",
+    "mojedelo:df8ac2ee-4d50-4128-9b40-4f13e68bb134",
     "mojedelo:df8cbbde-3cdc-444f-8353-0dd18a4e75b9",
     "mojedelo:dfa6a34f-bde9-4592-b8d4-7c5aac91e4a6",
     "mojedelo:dfaa53f9-73cb-437f-8d44-fc49fd7c2dad",
@@ -56778,6 +57008,7 @@
     "mojedelo:e755dd37-9e01-41a8-8cd1-4e7ed5140224",
     "mojedelo:e757acf5-d95c-429b-ab2c-edb17c3a4b38",
     "mojedelo:e7706dd3-35a0-4b6c-8af7-747dae4d8d72",
+    "mojedelo:e779a006-6b7d-480e-8c0d-fd75d10a6aa3",
     "mojedelo:e7810b6d-5c99-45d3-9df8-3c9b76a9cf9e",
     "mojedelo:e78169cf-3bf6-4fa7-b3b8-86948c8df45b",
     "mojedelo:e789ad9a-76a4-4bf4-b580-762e4128fb30",
@@ -56933,6 +57164,7 @@
     "mojedelo:edf42e44-957c-49b9-91ba-801dbf1afdd8",
     "mojedelo:edf7f7c9-67c1-4ce1-803a-c89297e2a80f",
     "mojedelo:edfa3c5d-47de-43ed-be46-57d9aad27c6c",
+    "mojedelo:edfb1210-932a-415c-bc8f-dd1091eaa4df",
     "mojedelo:ee156a62-a853-4aad-823b-b03d3dd89fc3",
     "mojedelo:ee1accef-de86-4e83-916d-8aba3885ea50",
     "mojedelo:ee1acf48-dd18-4748-a745-ed3297b5e823",
@@ -56983,6 +57215,7 @@
     "mojedelo:f022a996-778b-4953-abbd-ec1aff3ed188",
     "mojedelo:f025e023-58c2-4043-b9ac-ffec31edd10a",
     "mojedelo:f02f7603-074f-42ae-9fa8-1e20e5617972",
+    "mojedelo:f03d79c5-283f-402a-8189-d5c4321503e5",
     "mojedelo:f040e6ca-ead8-4597-a7cb-802c100e6e11",
     "mojedelo:f0549ea2-0892-471e-8ed6-579661f94da9",
     "mojedelo:f05a0b75-c32d-4087-8deb-8829a87de603",
@@ -57108,6 +57341,7 @@
     "mojedelo:f59df709-ff9c-4b73-923b-ef3ebbac9e12",
     "mojedelo:f5ac7a58-83e2-457f-af05-b4b8be808634",
     "mojedelo:f5c10a47-a6d5-4545-98ea-6308d4d32218",
+    "mojedelo:f5c75dc2-90d8-4edf-9637-5331c5b78944",
     "mojedelo:f5c7b5e1-1424-45d4-b554-bf5afd0830e2",
     "mojedelo:f5d32a64-fb69-4f3b-ac4a-168cfe594482",
     "mojedelo:f5d6110d-3ef9-4c72-b750-c7a252c3edc4",
@@ -57132,6 +57366,7 @@
     "mojedelo:f6b0a6a1-af11-4c11-b1c9-6ba9299e498a",
     "mojedelo:f6b69fd7-366f-4502-8baf-d2e13d9f7f04",
     "mojedelo:f6d0a729-84bd-4c53-a43d-e0709df3ec8e",
+    "mojedelo:f6d87ef1-a8fe-44fb-b28f-4414b2ec34ad",
     "mojedelo:f6dcbd5b-956f-433d-bc58-ccc39364765d",
     "mojedelo:f6dfe9c4-17f5-4be9-939a-208dee5da2b1",
     "mojedelo:f6e0aec6-5f86-4dcb-802e-bcd9eab7d3f3",
