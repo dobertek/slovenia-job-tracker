@@ -31,7 +31,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-05"
     },
     "kariera:karice0457d1d0e54840aa31a91c83812913": {
@@ -8837,7 +8837,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 1,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-05"
     },
     "mojedelo:6e11c87f-619e-43a8-b35d-2307a4a0761a": {
@@ -18765,7 +18765,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-28"
     },
     "mojedelo:1810e65c-734d-42a4-b9a5-63ccebbdd348": {
@@ -18782,7 +18782,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-09-28"
     },
     "mojedelo:7046b0bf-8583-472e-b78d-91f41599578e": {
@@ -37873,7 +37873,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": null,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-12"
     },
     "mojedelo:d09d3754-4a29-4386-9463-299421d26be3": {
@@ -43262,7 +43262,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:540366ca-8560-430d-914a-de2931cf2a15": {
@@ -43279,7 +43279,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:9dc3e487-57ab-4f32-bb15-cd0ebfeb8ac0": {
@@ -43347,7 +43347,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:8011e917-d962-448a-9b44-91186b07df4b": {
@@ -43415,7 +43415,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:fd404f32-d3c8-4b2b-bc24-363d0a5a8a77": {
@@ -43466,7 +43466,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:ad445485-a49e-4d3f-96c8-1df0f7cd2086": {
@@ -43636,7 +43636,7 @@
       "izmene": "1 izmena",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-25"
     },
     "mojedelo:f2954d43-a7b3-4d37-9594-6420b7e9ac30": {
@@ -43806,7 +43806,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-26"
     },
     "mojedelo:1dc6b482-ede5-4e68-b1c4-99bc7c73af7d": {
@@ -43942,7 +43942,7 @@
       "izmene": "3 izmene",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-26"
     },
     "mojedelo:f2f3e2ee-581c-4c28-89e2-bac0fb4e140c": {
@@ -48243,7 +48243,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-09"
     },
     "mojedelo:52ca9a81-5a51-4084-92ec-52cea1e3528c": {
@@ -48940,7 +48940,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-11"
     },
     "mojedelo:1d65f8df-f44f-4d6c-a161-a0b19e132141": {
@@ -50283,7 +50283,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-16"
     },
     "mojedelo:9732aa0e-56a4-456b-913e-03783796dfd4": {
@@ -50742,7 +50742,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-12-16"
     },
     "mojedelo:f03d79c5-283f-402a-8189-d5c4321503e5": {
@@ -53838,6 +53838,40 @@
       "stopnja": 2,
       "active": true,
       "first_seen": "2026-12-24"
+    },
+    "mojedelo:03807194-3b07-4747-b72a-54e80f196bc6": {
+      "id": "mojedelo:03807194-3b07-4747-b72a-54e80f196bc6",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/prodajalec-m-z-za-krajsi-delovni-cas-30-ur-teden-ljubljana-nc-citypark/03807194-3b07-4747-b72a-54e80f196bc6",
+      "title": "Prodajalec (m/ž) za krajši delovni čas (30 ur/ teden), Ljubljana (NC Citypark)",
+      "kraj": "Ljubljana (NC Citypark)",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-24",
+      "rok_prijave": "2027-01-24",
+      "kategorija": "Trgovina",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-25"
+    },
+    "mojedelo:8fb95336-e57b-475a-92cd-4ef9bced0f46": {
+      "id": "mojedelo:8fb95336-e57b-475a-92cd-4ef9bced0f46",
+      "source": "mojedelo",
+      "url": "https://www.mojedelo.com/oglas/prodajalec-m-z-za-polni-delovni-cas-ljubljana-nc-citypark/8fb95336-e57b-475a-92cd-4ef9bced0f46",
+      "title": "Prodajalec (m/ž) za polni delovni čas, Ljubljana (NC Citypark)",
+      "kraj": "Ljubljana (NC Citypark)",
+      "regija": "Osrednjeslovenska",
+      "datum_objave": "2026-12-24",
+      "rok_prijave": "2027-01-24",
+      "kategorija": "Trgovina",
+      "placa": "",
+      "izmene": "",
+      "izpit": "",
+      "stopnja": 4,
+      "active": true,
+      "first_seen": "2026-12-25"
     }
   },
   "seen": [
@@ -54240,6 +54274,7 @@
     "mojedelo:03785876-8276-462d-98e7-0c38e37432b4",
     "mojedelo:037998c6-9a48-474a-bc2b-95a5478f2b84",
     "mojedelo:037aab36-89bf-45f6-b09c-a624c4335100",
+    "mojedelo:03807194-3b07-4747-b72a-54e80f196bc6",
     "mojedelo:0386eb3e-698d-4727-8846-ea36bb1f2714",
     "mojedelo:03afbbef-387c-452e-a9dc-7bbd07df521e",
     "mojedelo:03b00641-1c76-4e1d-a870-626b683ea8bb",
@@ -57937,6 +57972,7 @@
     "mojedelo:8fa6379e-cf50-493d-90cf-fdf2ab850d70",
     "mojedelo:8fa77f31-27bb-4af4-bfbf-a1682b8ddb5c",
     "mojedelo:8fb8aefe-bb4a-4c2f-bd74-0c1deb340702",
+    "mojedelo:8fb95336-e57b-475a-92cd-4ef9bced0f46",
     "mojedelo:8fc44d7b-8b9c-4675-b383-8ddcca534817",
     "mojedelo:8fc8683c-4acb-4a92-9350-4bf65362badc",
     "mojedelo:8fe33ab2-e7e9-4906-b474-a94b8f27b4c9",
