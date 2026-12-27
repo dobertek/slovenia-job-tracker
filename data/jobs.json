@@ -44027,7 +44027,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:1c6bedc5-d5ea-4b71-9888-a385576fe3a2": {
@@ -44078,7 +44078,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:ce7dfa11-b109-4fa1-b05d-cc0d4c94cfc7": {
@@ -44095,7 +44095,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:65a7e039-79b7-4bc0-a91e-b86ef51367cc": {
@@ -44129,7 +44129,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:e5e6664d-c70f-4c07-b259-e1c082f8ec36": {
@@ -44163,7 +44163,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:4138092e-aae8-4ff2-8b94-164f560edb80": {
@@ -44197,7 +44197,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 3,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:14e42746-93ab-4e2c-a355-2d2f4007a882": {
@@ -44231,7 +44231,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:d977f8c6-910d-4d95-a287-8255f1610820": {
@@ -44248,7 +44248,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 1,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:0e30af3d-566a-4ed0-b92e-76f4b0a9b2b0": {
@@ -44265,7 +44265,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:8e1a3205-d207-4e70-b49f-e3ea218afcb3": {
@@ -44282,7 +44282,7 @@
       "izmene": "",
       "izpit": "kat. B",
       "stopnja": 5,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:5c859d2e-ebf0-4fba-9979-06262d17c1d4": {
@@ -44299,7 +44299,7 @@
       "izmene": "",
       "izpit": "",
       "stopnja": 4,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:c0293e14-5317-4015-9ae0-05f0eee805b1": {
@@ -44469,7 +44469,7 @@
       "izmene": "2 izmeni",
       "izpit": "",
       "stopnja": 2,
-      "active": true,
+      "active": false,
       "first_seen": "2026-11-27"
     },
     "mojedelo:6fe1254e-a953-451b-908f-2edb30db9425": {
